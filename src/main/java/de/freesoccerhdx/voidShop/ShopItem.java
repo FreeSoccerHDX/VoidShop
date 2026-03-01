@@ -54,7 +54,8 @@ public class ShopItem {
             if(PlayerMethods.hasEmptySlot(clickingPlayer, Optional.of(itemStack))) {
                 clickingPlayer.setLevel(clickingPlayer.getLevel() - cost);
                 clickingPlayer.getInventory().addItem(itemStack);
-                clickingPlayer.sendMessage("§aDu hast " + cost + " Levels ausgegeben und " + itemStack.getAmount() + "x " + itemStack.getType().name() + " erhalten.");
+                String name = itemStack.getItemMeta().hasDisplayName() ? itemStack.getItemMeta().getDisplayName() : itemStack.getType().name();
+                clickingPlayer.sendMessage("§aDu hast " + cost + " Levels ausgegeben und " + itemStack.getAmount() + "x " + name + " erhalten.");
                 clickingPlayer.playSound(clickingPlayer, Sound.ENTITY_PLAYER_LEVELUP, SoundCategory.PLAYERS, 1.0f, 0.5f+(float)(Math.random()*0.5f));
             } else {
                 clickingPlayer.sendMessage("§4Du hast keinen freien Platz im Inventar, um diesen Artikel zu kaufen.");
