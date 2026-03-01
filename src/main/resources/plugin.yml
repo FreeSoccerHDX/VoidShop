@@ -1,0 +1,13 @@
+name: VoidShop
+version: '1.0'
+main: de.freesoccerhdx.voidShop.VoidShop
+api-version: '1.21'
+commands:
+  voidshop:
+    description: Öffnet das VoidShop-Menü.
+    aliases:
+      - shop
+      - vshop
+      - vs
+    usage: /voidshop [enable/disable/toggle]
+    permission: voidshop.use

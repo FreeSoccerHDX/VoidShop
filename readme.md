@@ -1,0 +1,1 @@
+Simple but cool Shop-Plugin example for buying Items with XP-Level using the command '/shop' 
